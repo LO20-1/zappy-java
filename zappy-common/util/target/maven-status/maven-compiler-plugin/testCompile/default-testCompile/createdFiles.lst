@@ -1,0 +1,8 @@
+id\zappy\common\service\StorageServiceTest.class
+id\zappy\common\exception\HttpClientExceptionTest.class
+id\zappy\common\service\BaseHttpClientTest$TestHttpClient.class
+id\zappy\common\service\imageproxy\UnsignedImageProxyServiceTest.class
+id\zappy\common\service\imageproxy\SignedImageProxyServiceTest.class
+id\zappy\common\service\BaseHttpClientTest$TestParams.class
+id\zappy\common\service\BaseHttpClientTest.class
+id\zappy\common\util\JpaSortUtilsTest.class

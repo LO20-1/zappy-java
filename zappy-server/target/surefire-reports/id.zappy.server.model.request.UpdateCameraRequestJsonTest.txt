@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: id.zappy.server.model.request.UpdateCameraRequestJsonTest
+-------------------------------------------------------------------------------
+Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 3.212 s -- in id.zappy.server.model.request.UpdateCameraRequestJsonTest

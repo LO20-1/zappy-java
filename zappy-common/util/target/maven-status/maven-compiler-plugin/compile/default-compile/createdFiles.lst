@@ -1,0 +1,14 @@
+id\zappy\common\service\integration\zappyai\BaseHttpClient$1.class
+id\zappy\common\util\JpaSortUtils.class
+id\zappy\common\service\integration\zappyai\BaseHttpClient$2.class
+id\zappy\common\service\imageproxy\SignedImageProxyService$Builder.class
+id\zappy\common\util\HmacUtils.class
+id\zappy\common\service\imageproxy\AbstractImageProxyService.class
+id\zappy\common\service\integration\zappyai\BaseHttpClient.class
+id\zappy\common\service\StorageService.class
+id\zappy\common\exception\HttpClientException.class
+id\zappy\common\service\imageproxy\ImageProxyService.class
+id\zappy\common\exception\HttpClientRequestException.class
+id\zappy\common\service\imageproxy\UnsignedImageProxyService.class
+id\zappy\common\exception\HttpClientResponseException.class
+id\zappy\common\service\imageproxy\SignedImageProxyService.class

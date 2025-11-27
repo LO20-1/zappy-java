@@ -1,0 +1,69 @@
+### Spring Properties ###
+spring:
+  application:
+    name: zappy-lite
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    password: ${SPRING_DATASOURCE_USERNAME}
+    username: ${SPRING_DATASOURCE_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: ${SPRING_JPA_HIBERNATE_DDL_AUTO}
+  flyway:
+    url: ${SPRING_DATASOURCE_URL}
+    user: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+    locations: ${SPRING_FLYWAY_LOCATIONS}
+    enabled: ${SPRING_FLYWAY_ENABLED}
+server:
+  forward-headers-strategy: framework
+
+### Application Properties ###
+app:
+  name: zappy-lite
+  camera:
+    max-count: ${MAX_CAMERA_COUNT}
+    max-fps: ${CAMERA_MAX_FPS:15}
+    object-detection-threshold: ${CAMERA_OBJECT_DETECTION_THRESHOLD:0.25}
+    license-plate-threshold: ${CAMERA_LICENSE_PLATE_THRESHOLD:0.175}
+    ocr-threshold: ${CAMERA_OCR_THRESHOLD:0.7}
+  auth:
+    username: ${APP_AUTH_USERNAME}
+    password: ${APP_AUTH_PASSWORD}
+  messaging:
+    ai-tcp-endpoint: ${MESSAGING_AI_TCP_ENDPOINT}
+  jwt:
+    secret: ${JWT_SECRET_KEY}
+    access-token-expiry-millis: ${JWT_ACCESS_TOKEN_EXPIRY_MILLIS:86400000}
+    refresh-token-expiry-millis: ${JWT_REFRESH_TOKEN_EXPIRY_MILLIS:31536000000}
+  storage:
+    endpoint: ${APP_STORAGE_ENDPOINT}
+    access-key: ${APP_STORAGE_ACCESS_KEY}
+    secret-key: ${APP_STORAGE_SECRET_KEY}
+    bucket-name: ${APP_STORAGE_BUCKET_NAME}
+    expiry-in-seconds: ${APP_STORAGE_EXPIRY:86400}
+  data-retention:
+    days: ${DATA_RETENTION_DAYS:30}
+    enabled: ${DATA_RETENTION_ENABLED:true}
+    cron-expression: ${DATA_RETENTION_CRON_EXPRESSION:0 0 0 * * ?}
+  integration:
+    go2rtc:
+      endpoint: ${INTEGRATION_GO2RTC_ENDPOINT}
+      websocket-endpoint: ${INTEGRATION_GO2RTC_WEBSOCKET_ENDPOINT}
+      username: ${INTEGRATION_GO2RTC_USERNAME}
+      password: ${INTEGRATION_GO2RTC_PASSWORD}
+    zappy-ai:
+      endpoint: ${INTEGRATION_AI_ENDPOINT}
+      username: ${INTEGRATION_AI_USERNAME}
+      password: ${INTEGRATION_AI_PASSWORD}
+    image-proxy:
+      url: ${IMGPROXY_URL}
+      key: ${IMGPROXY_KEY}
+      salt: ${IMGPROXY_SALT}
+
+sentry:
+  dsn: ${SENTRY_DSN:-}
+  environment: ${SENTRY_ENVIRONMENT:development}
+  # Set traces-sample-rate to 1.0 to capture 100% of transactions for performance monitoring.
+  # We recommend adjusting this value in production.
+  traces-sample-rate: 1.0

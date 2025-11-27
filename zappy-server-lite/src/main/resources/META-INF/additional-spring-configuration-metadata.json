@@ -1,0 +1,154 @@
+{
+  "properties": [
+    {
+      "name": "app.name",
+      "type": "java.lang.String",
+      "description": "A description for 'app.name'."
+    },
+    {
+      "name": "app.data-retention.days",
+      "type": "java.lang.Integer",
+      "description": "A description for 'app.data-retention.days'."
+    },
+    {
+      "name": "app.data-retention.enabled",
+      "type": "java.lang.Boolean",
+      "description": "A description for 'app.data-retention.enabled'."
+    },
+    {
+      "name": "app.data-retention.cron-expression",
+      "type": "java.lang.String",
+      "description": "A description for 'app.data-retention.cron-expression'."
+    },
+    {
+      "name": "app.camera.max-count",
+      "type": "java.lang.Integer",
+      "description": "A description for 'app.camera.max-count'."
+    },
+    {
+      "name": "app.camera.max-fps",
+      "type": "java.lang.Integer",
+      "description": "A description for 'app.camera.max-fps'."
+    },
+    {
+      "name": "app.camera.object-detection-threshold",
+      "type": "java.lang.Float",
+      "description": "A description for 'app.camera.object-detection-threshold'."
+    },
+    {
+      "name": "app.camera.license-plate-threshold",
+      "type": "java.lang.Float",
+      "description": "A description for 'app.camera.license-plate-threshold'."
+    },
+    {
+      "name": "app.camera.ocr-threshold",
+      "type": "java.lang.Float",
+      "description": "A description for 'app.camera.ocr-threshold'."
+    },
+    {
+      "name": "app.auth.username",
+      "type": "java.lang.String",
+      "description": "A description for 'app.auth.username'."
+    },
+    {
+      "name": "app.auth.password",
+      "type": "java.lang.String",
+      "description": "A description for 'app.auth.password'."
+    },
+    {
+      "name": "app.jwt.secret",
+      "type": "java.lang.String",
+      "description": "A description for 'app.jwt.secret'."
+    },
+    {
+      "name": "app.jwt.access-token-expiry-millis",
+      "type": "java.lang.String",
+      "description": "A description for 'app.jwt.access-token-expiry-millis'."
+    },
+    {
+      "name": "app.jwt.refresh-token-expiry-millis",
+      "type": "java.lang.String",
+      "description": "A description for 'app.jwt.refresh-token-expiry-millis'."
+    },
+    {
+      "name": "app.storage.endpoint",
+      "type": "java.lang.String",
+      "description": "A description for 'app.storage.endpoint'."
+    },
+    {
+      "name": "app.storage.access-key",
+      "type": "java.lang.String",
+      "description": "A description for 'app.storage.access-key'."
+    },
+    {
+      "name": "app.storage.secret-key",
+      "type": "java.lang.String",
+      "description": "A description for 'app.storage.secret-key'."
+    },
+    {
+      "name": "app.storage.bucket-name",
+      "type": "java.lang.String",
+      "description": "A description for 'app.storage.bucket-name'."
+    },
+    {
+      "name": "app.storage.expiry-in-seconds",
+      "type": "java.lang.String",
+      "description": "A description for 'app.storage.bucket-name'."
+    },
+    {
+      "name": "app.integration.go2rtc.endpoint",
+      "type": "java.lang.String",
+      "description": "A description for 'app.integration.go2rtc.endpoint'."
+    },
+    {
+      "name": "app.integration.go2rtc.websocket-endpoint",
+      "type": "java.lang.String",
+      "description": "A description for 'app.integration.go2rtc.websocket-endpoint'."
+    },
+    {
+      "name": "app.integration.go2rtc.username",
+      "type": "java.lang.String",
+      "description": "A description for 'app.integration.go2rtc.username'."
+    },
+    {
+      "name": "app.integration.go2rtc.password",
+      "type": "java.lang.String",
+      "description": "A description for 'app.integration.go2rtc.password'."
+    },
+    {
+      "name": "app.integration.zappy-ai.endpoint",
+      "type": "java.lang.String",
+      "description": "A description for 'app.integration.zappy-ai.endpoint'."
+    },
+    {
+      "name": "app.integration.zappy-ai.username",
+      "type": "java.lang.String",
+      "description": "A description for 'app.integration.zappy-ai.username'."
+    },
+    {
+      "name": "app.integration.zappy-ai.password",
+      "type": "java.lang.String",
+      "description": "A description for 'app.integration.zappy-ai.password'."
+    },
+    {
+      "name": "app.messaging.ai-tcp-endpoint",
+      "type": "java.lang.String",
+      "description": "A description for 'app.messaging.ai-tcp-endpoint'."
+    },
+    {
+      "name": "app.integration.image-proxy.url",
+      "type": "java.lang.String",
+      "description": "A description for 'app.integration.image-proxy.url'."
+    },
+    {
+      "name": "app.integration.image-proxy.key",
+      "type": "java.lang.String",
+      "description": "A description for 'app.integration.image-proxy.key'."
+    },
+    {
+      "name": "app.integration.image-proxy.salt",
+      "type": "java.lang.String",
+      "description": "A description for 'app.integration.image-proxy.salt'."
+    }
+  ]
+}

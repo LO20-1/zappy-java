@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: id.zappy.common.service.imageproxy.UnsignedImageProxyServiceTest
+-------------------------------------------------------------------------------
+Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.009 s -- in id.zappy.common.service.imageproxy.UnsignedImageProxyServiceTest

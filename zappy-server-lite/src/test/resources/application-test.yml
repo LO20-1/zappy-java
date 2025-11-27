@@ -1,0 +1,63 @@
+### Spring Properties ###
+spring:
+  application:
+    name: zappy-lite
+  datasource:
+    driverClassName: org.h2.Driver
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;MODE=MySQL
+    username:
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+  flyway:
+    url: localhost
+    user: root
+    password: root
+    locations: filesystem:db/migration
+    enabled: false
+server:
+  forward-headers-strategy: framework
+
+### Application Properties ###
+app:
+  name: zappy-lite
+  camera:
+    max-count: 8
+    max-fps: 15
+    object-detection-threshold: 0.25
+    license-plate-threshold: 0.175
+    ocr-threshold: 0.7
+  auth:
+    username: root
+    password: root
+  messaging:
+    ai-tcp-endpoint: tcp://*:5001
+  jwt:
+    secret: secret
+    access-token-expiry-millis: 86400000
+    refresh-token-expiry-millis: 31536000000
+  storage:
+    endpoint: localhost
+    access-key: access-key
+    secret-key: secret-key
+    bucket-name: bucket
+    expiry-in-seconds: 86400
+  data-retention:
+    days: 30
+    enabled: false
+    cron-expression: 0 0 0 * * ?
+  integration:
+    go2rtc:
+      endpoint: localhost
+      websocket-endpoint: localhost
+      username: root
+      password: root
+    zappy-ai:
+      endpoint: localhost
+      username: root
+      password: root
+    image-proxy:
+      url: http://imageproxy.local
+      key: default-key
+      salt: default-salt

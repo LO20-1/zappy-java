@@ -1,0 +1,58 @@
+spring:
+  main:
+    allow-bean-definition-overriding: true
+  application:
+    name: zappy-server
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    open-in-view: true
+  datasource:
+    driverClassName: org.h2.Driver
+    url: jdbc:h2:mem:testdb;DB_CLOSE_DELAY=-1;MODE=MySQL
+    username: test
+    password: test
+  flyway:
+    url: jdbc:h2:mem:testdb
+    user: test
+    password: test
+    locations: classpath:db/migration
+    enabled: false
+
+app:
+  name: zappy-server
+  auth:
+    username: username
+    password: password
+  jwt:
+    secret: secret
+    access-token-expiry-millis: 86400000
+    refresh-token-expiry-millis: 31536000000
+  messaging:
+    ai-tcp-endpoint: tcp://localhost:5002
+    fr-mq-topic: fr-topic
+  elastic:
+    schema: http
+    host: localhost
+    port: 9200
+    username: elastic
+    password: elastic
+  storage:
+    endpoint: http://storage.test
+    access-key: access-key
+    secret-key: secret-key
+    bucket-name: bucket
+  integration:
+    go2rtc:
+      endpoint: localhost
+      websocket-endpoint: localhost
+      username: root
+      password: root
+    zappy-ai:
+      endpoint: localhost
+      username: root
+      password: root
+    image-proxy:
+      url: http://imageproxy.local
+      key: default-key
+      salt: default-salt

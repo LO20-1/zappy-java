@@ -1,0 +1,52 @@
+### Spring Properties ###
+spring:
+  application:
+    name: zappy-server
+  jpa:
+    hibernate:
+      ddl-auto: ${SPRING_JPA_HIBERNATE_DDL_AUTO}
+    open-in-view: true
+  datasource:
+    url: ${SPRING_DATASOURCE_URL}
+    username: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+  flyway:
+    url: ${SPRING_DATASOURCE_URL}
+    user: ${SPRING_DATASOURCE_USERNAME}
+    password: ${SPRING_DATASOURCE_PASSWORD}
+    locations: ${SPRING_FLYWAY_LOCATIONS}
+    enabled: ${SPRING_FLYWAY_ENABLED}
+
+### Application Properties ###
+app:
+  name: zappy-server
+  auth:
+    username: ${APP_AUTH_USERNAME}
+    password: ${APP_AUTH_PASSWORD}
+  jwt:
+    secret: ${JWT_SECRET_KEY}
+    access-token-expiry-millis: ${JWT_ACCESS_TOKEN_EXPIRY_MILLIS:86400000}
+    refresh-token-expiry-millis: ${JWT_REFRESH_TOKEN_EXPIRY_MILLIS:31536000000}
+  integration:
+    image-proxy:
+      url: ${IMGPROXY_URL}
+      key: ${IMGPROXY_KEY}
+      salt: ${IMGPROXY_SALT}
+    zappy-ai:
+      endpoint: ${INTEGRATION_AI_ENDPOINT}
+      username: ${INTEGRATION_AI_USERNAME}
+      password: ${INTEGRATION_AI_PASSWORD}
+  messaging:
+    ai-tcp-endpoint: ${MESSAGING_AI_TCP_ENDPOINT}
+    fr-mq-topic: ${MESSAGING_FR_MQ_TOPIC}
+  elastic:
+    schema: ${ELASTIC_SCHEMA}
+    host: ${ELASTIC_HOST}
+    port: ${ELASTIC_PORT}
+    username: ${ELASTIC_USERNAME}
+    password: ${ELASTIC_PASSWORD}
+  storage:
+    endpoint: ${APP_STORAGE_ENDPOINT}
+    access-key: ${APP_STORAGE_ACCESS_KEY}
+    secret-key: ${APP_STORAGE_SECRET_KEY}
+    bucket-name: ${APP_STORAGE_BUCKET_NAME}

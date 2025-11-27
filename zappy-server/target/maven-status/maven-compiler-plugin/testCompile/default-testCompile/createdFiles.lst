@@ -1,0 +1,12 @@
+id\zappy\server\service\CameraServiceTest.class
+id\zappy\server\service\FrTargetFaceServiceTest.class
+id\zappy\server\model\request\UpdateCameraRequestJsonTest.class
+id\zappy\server\config\AuditingConfigTest.class
+id\zappy\server\service\FrListServiceTest.class
+id\zappy\server\service\ZappyAiHttpClientTest.class
+id\zappy\server\messaging\FrMessageHandlerTest.class
+id\zappy\server\service\AiServiceTest.class
+id\zappy\server\ZappyServerApplicationTests.class
+id\zappy\server\service\MediaServiceTest.class
+id\zappy\server\model\request\UpdateCameraRequestValidationTest.class
+id\zappy\server\config\ElasticBeanConfig.class
